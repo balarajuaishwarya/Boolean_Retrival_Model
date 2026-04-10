@@ -8,13 +8,7 @@ from typing import List
 
 class Tokenizer:
 
-    def __init__(self):
-        # Add these download commands
-        nltk.download('stopwords', quiet=True)
-        nltk.download('wordnet', quiet=True)
-        nltk.download('averaged_perceptron_tagger', quiet=True)
-        nltk.download('averaged_perceptron_tagger_eng', quiet=True) # <-- This fixes your error!
-        
+    def __init__(self):  
         self.lemmatizer = WordNetLemmatizer()
 
     def tokenization(self, text: str) -> List[str]:
